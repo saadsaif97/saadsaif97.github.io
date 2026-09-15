@@ -26,45 +26,6 @@ const titleSchema = {
   },
 };
 
-const faqSchema = {
-  "@context": "https://schema.org",
-  "@type": "FAQPage",
-  mainEntity: [
-    {
-      "@type": "Question",
-      name: "What are the prerequisites for this Shopify training?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "You just need to know basic HTML, CSS, and JavaScript. Everything else about Shopify theme development, Liquid, app development, and debugging is taught from scratch.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is the training free?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. The full training is published free on YouTube.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "How can I give feedback on the training?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Use the feedback survey on this page to share your thoughts after watching.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Is the training taught with AI?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. The entire course shows how to use AI throughout the Shopify development workflow, from theme building and Figma to Shopify conversion to app development and debugging, while also teaching the core foundations without AI.",
-      },
-    },
-  ],
-};
-
 const YOUTUBE_URL = "https://youtube.com/@saadsaif97"; // TODO: replace with your channel/playlist link
 const WHATSAPP_COMMUNITY_LINK = "https://chat.whatsapp.com/BR8UCvkjDoiDG1wg5i9XYd";
 
@@ -133,112 +94,10 @@ const modules = [
     ],
   },
 ];
-
-const benefits = [
-  {
-    title: "Learn Shopify Plus skills",
-    description:
-      "Checkout extensions, admin extensions, and Shopify Functions open the door to high-paying Shopify Plus work.",
-  },
-  {
-    title: "AI speeds you up",
-    description:
-      "You'll see exactly how AI accelerates building and debugging, while still mastering the fundamentals that keep you confident.",
-  },
-  {
-    title: "Real-world, not theory",
-    description:
-      "Every module uses real stores, real bugs, and real client scenarios so you know what modern agencies actually do.",
-  },
-  {
-    title: "Personal problems solved live",
-    description:
-      "Recommend your problem, bug, or glitch and I'll solve it on camera so you, and the whole community, learn from it.",
-  },
-];
-
-const testimonials = [
-  {
-    quote:
-      "Saad's Shopify Theme Development course is a fantastic opportunity to fast-track your career as a Shopify theme developer. With just a basic understanding of HTML, CSS, and JavaScript, you'll dive into a hands-on, project-based learning experience building real, functional components of a Shopify theme from the ground up. I recommend this course to beginners and experienced developers alike.",
-    name: "Adnan Afsari",
-    role: "Shopify Developer",
-    rating: 5,
-    avatar:
-      "https://media.licdn.com/dms/image/v2/C5103AQFfUyGrapZFyA/profile-displayphoto-shrink_800_800/profile-displayphoto-shrink_800_800/0/1570467782554?e=1788998400&v=beta&t=JsrMXtclHYDVoeckxnRgPnfFQeBdw15M7X6qEC8Fg9A",
-  },
-  {
-    quote:
-      "I have been providing Shopify Store Designing services since 2020, focusing mainly on theme customization without any custom coding work. During the training, I learned about various aspects of Shopify, including theme files, sections, variants, checkout, and my personal favorite: debugging. Saad Bhai's teaching style is very professional, clear, and easy to follow. The practical, hands-on approach made learning much more effective.",
-    name: "Hafiz Roman",
-    role: "Shopify Developer",
-    rating: 5,
-    avatar:
-      "https://media.licdn.com/dms/image/v2/D4D03AQHDGT6VfQQMjA/profile-displayphoto-scale_400_400/B4DZe6hu0cHMAk-/0/1751181096289?e=1788998400&v=beta&t=4MRa7uGKHtDfENOjACB5CnXKXhAC4u3hmURbNM18NMk",
-  },
-  {
-    quote:
-      "Before this training, I knew little about Shopify theme development. I learned how themes work, customize them, and use Liquid effectively. Sir Saad's clear and practical teaching style made learning easy and applicable to real projects.",
-    name: "Anees",
-    role: "Shopify Developer",
-    rating: 5,
-    avatar: "",
-  },
-];
-
-const faqs = [
-  {
-    question: "Do I need to know Shopify before joining?",
-    answer:
-      "No. You only need basic HTML, CSS, and JavaScript. We start with the Shopify admin panel and build everything from scratch, including a complete theme from a blank folder.",
-  },
-  {
-    question: "Is this training really free?",
-    answer:
-      "Yes. The full training is published on YouTube for free, no payment required.",
-  },
-  {
-    question: "How do I give feedback on the training?",
-    answer:
-      "Use the feedback survey on this page. Your input helps shape future lessons and updates.",
-  },
-  {
-    question: "Do I need a Shopify Plus store?",
-    answer:
-      "No. You'll set up unlimited free development stores using the Shopify Partners account, which requires no paid plan. The Shopify Plus extensions (checkout, admin, functions) are covered so you're ready for Plus client work.",
-  },
-  {
-    question: "Is this course taught with AI?",
-    answer:
-      "Yes, throughout. You'll learn to build themes, convert Figma designs, develop apps, and debug, all with AI as your accelerator. I also teach debugging techniques without AI so you have clear, solid foundations.",
-  },
-];
-
-const steps = [
-  {
-    step: "1",
-    title: "Watch the training on YouTube",
-    description:
-      "Follow along with every module, from theme foundations to Shopify Plus apps and automations, all free.",
-  },
-  {
-    step: "2",
-    title: "Build alongside the lessons",
-    description:
-      "Set up a free Shopify Partners dev store and practice each module as you go.",
-  },
-  {
-    step: "3",
-    title: "Share your feedback",
-    description:
-      "Use the survey on this page to tell us what worked, what didn't, and what you'd like to see next.",
-  },
-];
 ---
 
 <Layout title={title} description={description} ogImage="/shopify-ai-training.png">
   <script type="application/ld+json" is:inline set:html={JSON.stringify(titleSchema)} />
-  <script type="application/ld+json" is:inline set:html={JSON.stringify(faqSchema)} />
 
   <main id="main-content">
     {/* ----- HERO ----- */}
@@ -255,27 +114,6 @@ const steps = [
       <p class="mx-auto mb-2 max-w-2xl">
         Learn Shopify development through real client projects from advanced themes and custom apps to automations. Build with confidence, solve problems faster, and take on higher-paying client work.
       </p>
-
-      <div class="mx-auto mt-8 max-w-xl rounded-xl border border-border bg-muted/40 p-6">
-        <p class="text-sm font-semibold uppercase tracking-wide text-foreground/60">
-          Now free on YouTube
-        </p>
-        <p class="my-2 text-3xl font-extrabold text-accent">$0</p>
-        <p class="mb-4 text-sm text-foreground/60">
-          The full training, no payment required.
-        </p>
-        <a
-          href={YOUTUBE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-block w-full rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
-        >
-          Watch on YouTube
-        </a>
-        <p class="mt-3 text-xs text-foreground/50">
-          Watched it? Leave your feedback using the survey on this page.
-        </p>
-      </div>
 
       <ul class="mx-auto mt-8 grid max-w-3xl grid-cols-1 gap-2 sm:grid-cols-2">
         {
@@ -308,36 +146,15 @@ const steps = [
           title="Shopify Development Training with AI - Introduction"
         ></iframe>
       </div>
-    </section>
 
-    <Hr />
-
-    {/* ----- PROBLEM / WHY ----- */}
-    <section id="why" class="pt-12 pb-6">
-      <p class="mb-2 text-sm font-semibold tracking-wide text-accent uppercase">
-        Why This Training
-      </p>
-      <h2 class="mb-6 text-2xl font-semibold tracking-wide">
-        Most courses teach theory. This trains you for real client work.
-      </h2>
-
-      <p class="mb-4 max-w-2xl">
-        We don't stop at themes. We cover the entire Shopify ecosystem: Plus
-        extensions, Shopify Functions, custom apps, public app deployment, Flow
-        automation, and client hunting. By the end, you'll be ready to work for
-        modern agencies and Shopify Plus stores.
-      </p>
-
-      <div class="grid grid-cols-1 gap-6 md:grid-cols-2">
-        {
-          benefits.map(({ title, description }) => (
-            <div class="rounded-xl border border-border bg-muted/50 p-5 shadow-sm transition-shadow duration-200 hover:shadow-md">
-              <h3 class="mb-2 text-lg font-semibold">{title}</h3>
-              <p class="text-sm text-foreground/60">{description}</p>
-            </div>
-          ))
-        }
-      </div>
+      <a
+        href={YOUTUBE_URL}
+        target="_blank"
+        rel="noopener noreferrer"
+        class="mt-6 inline-block rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
+      >
+        Watch the Full Training on YouTube
+      </a>
     </section>
 
     <Hr />
@@ -375,131 +192,6 @@ const steps = [
           ))
         }
       </ol>
-    </section>
-
-    <Hr />
-
-    {/* ----- FIGMA HIGHLIGHT ----- */}
-    <section id="figma" class="pt-12 pb-6">
-      <p class="mb-2 text-sm font-semibold tracking-wide text-accent uppercase">
-        A Personal Favourite
-      </p>
-      <h2 class="mb-4 text-2xl font-semibold tracking-wide">
-        Figma to Shopify, with AI working beside you.
-      </h2>
-      <p class="mb-2 max-w-2xl">
-        You'll see how dramatically more efficient your workflow becomes when
-        AI converts Figma designs into Shopify-compatible code, then we refine
-        it by hand.
-      </p>
-      <p class="text-sm text-foreground/60">
-        This is the exact conversion workflow modern developers use to turn
-        designs into working stores faster.
-      </p>
-    </section>
-
-    <Hr />
-
-    {/* ----- HOW TO GET STARTED / FEEDBACK ----- */}
-    <section id="get-started" class="pt-12 pb-6">
-      <p class="mb-2 text-sm font-semibold tracking-wide text-accent uppercase">
-        Get Started
-      </p>
-      <h2 class="mb-8 text-2xl font-semibold tracking-wide">
-        Watch, build, and tell us what you think.
-      </h2>
-
-      <ol class="grid grid-cols-1 gap-6">
-        {
-          steps.map(({ step, title, description }) => (
-            <li class="flex gap-4">
-              <span class="flex size-8 shrink-0 items-center justify-center rounded-lg bg-accent text-sm font-bold text-background">
-                {step}
-              </span>
-              <div>
-                <h3 class="font-semibold">{title}</h3>
-                <p class="text-sm text-foreground/60">{description}</p>
-              </div>
-            </li>
-          ))
-        }
-      </ol>
-
-      <div class="mt-8 rounded-xl border border-border bg-muted/40 p-6 text-center">
-        <h3 class="mb-2 text-lg font-semibold">
-          Ready to start learning?
-        </h3>
-        <p class="mb-4 text-sm text-foreground/60">
-          The full training is free on YouTube. After watching, please leave
-          your feedback in the survey on this page, it genuinely helps.
-        </p>
-        <a
-          href={YOUTUBE_URL}
-          target="_blank"
-          rel="noopener noreferrer"
-          class="inline-block rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
-        >
-          Watch on YouTube
-        </a>
-      </div>
-    </section>
-
-    <Hr />
-
-    {/* ----- TESTIMONIALS ----- */}
-    <section id="testimonials" class="pt-12 pb-6">
-      <p class="mb-2 text-sm font-semibold tracking-wide text-accent uppercase">
-        Student Feedback
-      </p>
-      <h2 class="mb-8 text-2xl font-semibold tracking-wide">
-        Real students, real results.
-      </h2>
-
-      <ul class="grid grid-cols-1 gap-6 md:grid-cols-3">
-        {
-          testimonials.map(({ quote, name, role, rating, avatar }) => (
-            <li class="flex flex-col rounded-xl border border-border bg-muted/50 p-5 shadow-sm transition-shadow duration-200 hover:shadow-md">
-              <div class="mb-3 flex gap-0.5" aria-label={`${rating} out of 5 stars`}>
-                {Array.from({ length: rating }).map(_ => (
-                  <svg
-                    xmlns="http://www.w3.org/2000/svg"
-                    viewBox="0 0 20 20"
-                    fill="currentColor"
-                    class="size-4 text-accent"
-                    aria-hidden="true"
-                  >
-                    <path d="M9.049 2.927c.3-.921 1.603-.921 1.902 0l1.286 3.957a1 1 0 00.95.69h4.163c.969 0 1.371 1.24.588 1.81l-3.368 2.447a1 1 0 00-.363 1.118l1.287 3.957c.3.921-.755 1.688-1.539 1.118l-3.368-2.447a1 1 0 00-1.175 0l-3.368 2.447c-.784.57-1.838-.197-1.539-1.118l1.287-3.957a1 1 0 00-.363-1.118L2.063 9.384c-.783-.57-.38-1.81.588-1.81h4.163a1 1 0 00.95-.69l1.285-3.957z" />
-                  </svg>
-                ))}
-              </div>
-              <blockquote class="mb-4 flex-1 text-sm text-foreground/60">
-                &ldquo;{quote}&rdquo;
-              </blockquote>
-              <footer class="flex items-center gap-3 w-full p-0">
-                {avatar ? (
-                  <img
-                    src={avatar}
-                    alt={`${name} photo`}
-                    class="size-11 shrink-0 rounded-full object-cover"
-                    loading="lazy"
-                  />
-                ) : (
-                  <span
-                    class="flex size-11 shrink-0 items-center justify-center rounded-full bg-accent/20 text-sm font-bold text-accent"
-                    aria-hidden="true"
-                  >
-                    {name.charAt(0)}
-                  </span>
-                )}
-                <div>
-                  <p class="font-semibold">{name}</p>
-                  <p class="text-sm text-foreground/60">{role}</p>
-                </div>
-              </footer>
-            </li>
-          ))
-        }
-      </ul>
     </section>
 
     <Hr />
@@ -543,51 +235,10 @@ const steps = [
           Join the WhatsApp Community
         </a>
       </div>
-    </section>
 
-    <Hr />
-
-    {/* ----- FAQ ----- */}
-    <section id="faq" class="pt-12 pb-6">
-      <h2 class="mb-6 text-2xl font-semibold tracking-wide">
-        Frequently Asked Questions
-      </h2>
-
-      <div class="flex flex-col gap-3">
-        {
-          faqs.map(({ question, answer }) => (
-            <details class="group rounded-xl border border-border bg-muted/50 p-4">
-              <summary class="cursor-pointer list-none font-semibold marker:content-none">
-                {question}
-              </summary>
-              <p class="mt-2 text-sm text-foreground/60">{answer}</p>
-            </details>
-          ))
-        }
-      </div>
-    </section>
-
-    <Hr />
-
-    {/* ----- FINAL CTA ----- */}
-    <section id="final-cta" class="pt-12 pb-6 text-center">
-      <h2 class="mb-4 text-2xl font-semibold tracking-wide">
-        Become Shopify Plus ready with AI.
-      </h2>
-      <p class="mb-2">Most comprehensive training you'll find online.</p>
-      <p class="mb-2">Free, on YouTube.</p>
-      <p class="mb-6">Watch it, then tell us what you think.</p>
-
-      <a
-        href={YOUTUBE_URL}
-        target="_blank"
-        rel="noopener noreferrer"
-        class="inline-block rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
-      >
-        Watch on YouTube
-      </a>
-      <p class="mt-3 text-sm text-foreground/60">
-        Please share your feedback using the survey on this page.
+      <p class="mt-8 text-center text-sm text-foreground/60">
+        Have thoughts on the training? Use the feedback survey in the
+        bottom-right corner of this page to let us know.
       </p>
     </section>
   </main>
