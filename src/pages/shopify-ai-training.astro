@@ -4,9 +4,9 @@ import Hr from "@/components/Hr.astro";
 import { SITE } from "@/config";
 
 const title =
-  "Shopify Development Training with AI | Most Comprehensive Course";
+  "Free Shopify Development Training with AI | Most Comprehensive Course";
 const description =
-  "The most comprehensive Shopify development training you'll ever find. Learn theme development, Figma to Shopify, Plus apps, functions, and debugging, all accelerated with AI. Starting at $20.";
+  "The most comprehensive Shopify development training you'll ever find, free on YouTube. Learn theme development, Figma to Shopify, Plus apps, functions, and debugging, all accelerated with AI.";
 
 const titleSchema = {
   "@context": "https://schema.org",
@@ -18,12 +18,6 @@ const titleSchema = {
     "@type": "Person",
     name: "Saad Saif",
     url: SITE.website,
-  },
-  offers: {
-    "@type": "Offer",
-    price: "20",
-    priceCurrency: "USD",
-    availability: "https://schema.org/PreOrder",
   },
   hasCourseInstance: {
     "@type": "CourseInstance",
@@ -46,26 +40,18 @@ const faqSchema = {
     },
     {
       "@type": "Question",
-      name: "How much does the training cost?",
+      name: "Is the training free?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "The training starts at $20 USD. International students can pay via Payoneer at saadgfx97@gmail.com. Students in Pakistan can pay 3,700 PKR via bank transfer (IBAN PK74NBPA0401004518262263, EcomWonk, National Bank of Pakistan).",
+        text: "Yes. The full training is published free on YouTube.",
       },
     },
     {
       "@type": "Question",
-      name: "How do I reserve my seat?",
+      name: "How can I give feedback on the training?",
       acceptedAnswer: {
         "@type": "Answer",
-        text: "Complete the payment using Payoneer or bank transfer, then send a screenshot of the payment to WhatsApp at +923037338357 to reserve your seat.",
-      },
-    },
-    {
-      "@type": "Question",
-      name: "Will the price go up?",
-      acceptedAnswer: {
-        "@type": "Answer",
-        text: "Yes. The training is currently in production at the launch price of $20. Once the training is completed, the price may increase.",
+        text: "Use the feedback survey on this page to share your thoughts after watching.",
       },
     },
     {
@@ -79,18 +65,8 @@ const faqSchema = {
   ],
 };
 
-const PAYONEER_EMAIL = "saadgfx97@gmail.com";
-const WHATSAPP_NUMBER = "+923037338357";
-const WHATSAPP_LINK = `https://wa.me/923037338357?text=${encodeURIComponent(
-  "Hi Saad! I've completed the payment for the Shopify Development Training with AI. Here is my payment screenshot and I'd like to reserve my seat."
-)}`;
+const YOUTUBE_URL = "https://youtube.com/@yourchannel"; // TODO: replace with your channel/playlist link
 const WHATSAPP_COMMUNITY_LINK = "https://chat.whatsapp.com/BR8UCvkjDoiDG1wg5i9XYd";
-
-const PAYMENT_URL = `mailto:${PAYONEER_EMAIL}?subject=${encodeURIComponent(
-  "Shopify Development Training with AI - Payment"
-)}&body=${encodeURIComponent(
-  "Hi Saad,\n\nI'd like to enroll in the Shopify Development Training with AI. I'll send my Payoneer payment now.\n\nThanks!"
-)}`;
 
 const heroItem_01 = "100% AI-Accelerated Development";
 const heroItem_02 = "From Zero to Shopify Plus Ready";
@@ -217,19 +193,14 @@ const faqs = [
       "No. You only need basic HTML, CSS, and JavaScript. We start with the Shopify admin panel and build everything from scratch, including a complete theme from a blank folder.",
   },
   {
-    question: "What payment methods do you accept?",
+    question: "Is this training really free?",
     answer:
-      "International students can pay $20 USD via Payoneer to saadgfx97@gmail.com. Students in Pakistan pay 3,700 PKR via bank transfer to EcomWonk, National Bank of Pakistan, IBAN PK74NBPA0401004518262263.",
+      "Yes. The full training is published on YouTube for free, no payment required.",
   },
   {
-    question: "How do I confirm my seat after paying?",
+    question: "How do I give feedback on the training?",
     answer:
-      "After completing the payment, send the screenshot to WhatsApp at +923037338357 and I'll reserve your seat for you.",
-  },
-  {
-    question: "Will the price increase later?",
-    answer:
-      "Yes. The training is currently in production and available at the launch price of $20. Once the training is completed, the price may go up, so pre-registering now locks in the best rate.",
+      "Use the feedback survey on this page. Your input helps shape future lessons and updates.",
   },
   {
     question: "Do I need a Shopify Plus store?",
@@ -246,21 +217,21 @@ const faqs = [
 const steps = [
   {
     step: "1",
-    title: "Choose your payment method",
+    title: "Watch the training on YouTube",
     description:
-      "International: send $20 USD via Payoneer to saadgfx97@gmail.com. In Pakistan: send 3,700 PKR via bank transfer to EcomWonk (National Bank of Pakistan).",
+      "Follow along with every module, from theme foundations to Shopify Plus apps and automations, all free.",
   },
   {
     step: "2",
-    title: "Complete the payment",
+    title: "Build alongside the lessons",
     description:
-      "Use the email above for Payoneer, or the bank details above for the PKR transfer.",
+      "Set up a free Shopify Partners dev store and practice each module as you go.",
   },
   {
     step: "3",
-    title: "Send the screenshot on WhatsApp",
+    title: "Share your feedback",
     description:
-      "Message the payment screenshot to +923037338357 to reserve your seat. It's that simple.",
+      "Use the survey on this page to tell us what worked, what didn't, and what you'd like to see next.",
   },
 ];
 ---
@@ -273,7 +244,7 @@ const steps = [
     {/* ----- HERO ----- */}
     <section id="hero" class="pt-12 pb-6 text-center sm:pt-20">
       <p class="text-sm font-semibold tracking-wide text-accent uppercase">
-        Save Time. Earn More.
+        Free. Watch. Learn.
       </p>
 
       <h1 class="my-4 inline-block text-4xl font-extrabold tracking-tight sm:text-5xl">
@@ -287,27 +258,22 @@ const steps = [
 
       <div class="mx-auto mt-8 max-w-xl rounded-xl border border-border bg-muted/40 p-6">
         <p class="text-sm font-semibold uppercase tracking-wide text-foreground/60">
-          Launch price
+          Now free on YouTube
         </p>
-        <p class="my-2 text-5xl font-extrabold text-accent">$20</p>
-        <p class="mb-1 text-sm text-foreground/60">
-          One-time payment. No monthly fees.
-        </p>
-        <p class="mb-1 text-sm text-foreground/60">
-          Pakistan students: 3,700 PKR.
-        </p>
-        <p class="mb-4 text-xs text-foreground/50">
-          Price may increase once the training is completed. Reserve your seat
-          now.
+        <p class="my-2 text-3xl font-extrabold text-accent">$0</p>
+        <p class="mb-4 text-sm text-foreground/60">
+          The full training, no payment required.
         </p>
         <a
-          href={PAYMENT_URL}
+          href={YOUTUBE_URL}
+          target="_blank"
+          rel="noopener noreferrer"
           class="inline-block w-full rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
         >
-          Reserve My Seat
+          Watch on YouTube
         </a>
         <p class="mt-3 text-xs text-foreground/50">
-          Pay with Payoneer or local bank transfer. Details below.
+          Watched it? Leave your feedback using the survey on this page.
         </p>
       </div>
 
@@ -434,13 +400,13 @@ const steps = [
 
     <Hr />
 
-    {/* ----- HOW TO ENROLL / PRICING ----- */}
-    <section id="enroll" class="pt-12 pb-6">
+    {/* ----- HOW TO GET STARTED / FEEDBACK ----- */}
+    <section id="get-started" class="pt-12 pb-6">
       <p class="mb-2 text-sm font-semibold tracking-wide text-accent uppercase">
-        How to Enroll
+        Get Started
       </p>
       <h2 class="mb-8 text-2xl font-semibold tracking-wide">
-        Reserve your seat in 3 simple steps.
+        Watch, build, and tell us what you think.
       </h2>
 
       <ol class="grid grid-cols-1 gap-6">
@@ -459,71 +425,22 @@ const steps = [
         }
       </ol>
 
-      <div class="mt-8 grid grid-cols-1 gap-6 md:grid-cols-2">
-        {/* Payoneer - international */}
-        <div class="rounded-xl border border-border bg-muted/50 p-6">
-          <h3 class="mb-2 text-lg font-semibold">International (Payoneer)</h3>
-          <p class="mb-3 text-sm text-foreground/60">
-            Pay <strong class="text-foreground">$20 USD</strong> to the email
-            below via Payoneer.
-          </p>
-          <p class="mb-6 text-sm">Payoneer email:</p>
-          <a
-            href={PAYMENT_URL}
-            class="mb-4 inline-block w-full truncate rounded border border-muted bg-background px-4 py-3 text-center text-sm font-semibold text-accent"
-          >
-            {PAYONEER_EMAIL}
-          </a>
-          <a
-            href={PAYMENT_URL}
-            class="inline-block w-full rounded bg-accent px-6 py-3 text-center text-sm font-semibold text-background transition hover:opacity-90"
-          >
-            Pay $20 via Payoneer
-          </a>
-        </div>
-
-        {/* Pakistan bank transfer */}
-        <div class="rounded-xl border border-border bg-muted/50 p-6">
-          <h3 class="mb-2 text-lg font-semibold">Pakistan (Bank Transfer)</h3>
-          <p class="mb-3 text-sm text-foreground/60">
-            Pay <strong class="text-foreground">3,700 PKR</strong> via bank
-            transfer.
-          </p>
-          <dl class="mb-6 space-y-2 text-sm">
-            <div>
-              <dt class="font-semibold">Account Title</dt>
-              <dd class="text-foreground/60">EcomWonk</dd>
-            </div>
-            <div>
-              <dt class="font-semibold">Bank</dt>
-              <dd class="text-foreground/60">National Bank of Pakistan</dd>
-            </div>
-            <div>
-              <dt class="font-semibold">IBAN</dt>
-              <dd class="break-all text-foreground/60">
-                PK74NBPA0401004518262263
-              </dd>
-            </div>
-          </dl>
-        </div>
-      </div>
-
       <div class="mt-8 rounded-xl border border-border bg-muted/40 p-6 text-center">
         <h3 class="mb-2 text-lg font-semibold">
-          Finished paying? Reserve your seat now.
+          Ready to start learning?
         </h3>
         <p class="mb-4 text-sm text-foreground/60">
-          Send your payment screenshot on WhatsApp and I'll confirm your spot.
+          The full training is free on YouTube. After watching, please leave
+          your feedback in the survey on this page, it genuinely helps.
         </p>
         <a
-          href={WHATSAPP_LINK}
+          href={YOUTUBE_URL}
           target="_blank"
           rel="noopener noreferrer"
           class="inline-block rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
         >
-          Send Screenshot on WhatsApp
+          Watch on YouTube
         </a>
-        <p class="mt-3 text-xs text-foreground/60">WhatsApp: {WHATSAPP_NUMBER}</p>
       </div>
     </section>
 
@@ -658,17 +575,19 @@ const steps = [
         Become Shopify Plus ready with AI.
       </h2>
       <p class="mb-2">Most comprehensive training you'll find online.</p>
-      <p class="mb-2">Currently at a launch price.</p>
-      <p class="mb-6">Lock it in before the price goes up.</p>
+      <p class="mb-2">Free, on YouTube.</p>
+      <p class="mb-6">Watch it, then tell us what you think.</p>
 
       <a
-        href={PAYMENT_URL}
+        href={YOUTUBE_URL}
+        target="_blank"
+        rel="noopener noreferrer"
         class="inline-block rounded bg-accent px-6 py-3 text-sm font-semibold text-background transition hover:opacity-90"
       >
-        Reserve My Seat, $20
+        Watch on YouTube
       </a>
       <p class="mt-3 text-sm text-foreground/60">
-        Questions? Message me on WhatsApp: {WHATSAPP_NUMBER}
+        Please share your feedback using the survey on this page.
       </p>
     </section>
   </main>
