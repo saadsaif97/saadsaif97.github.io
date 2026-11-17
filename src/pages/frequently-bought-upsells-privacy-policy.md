@@ -1,5 +1,7 @@
 ---
+layout: ../layouts/PolicyLayout.astro
 title: Privacy Policy – Frequently Bought & Upsells
+description: "Frequently bought together bundles with discounts. A/B test offers to raise AOV."
 ---
 
 # Privacy Policy
